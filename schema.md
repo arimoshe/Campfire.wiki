@@ -21,7 +21,11 @@
 | `id`        | bigint    | not null, primary key          |
 | `name`      | string    | not null                       |
 | `type_id`   | string    | not null, indexed, foreign_key |
-| `address`   | string    | not null, indexed, unique      |
+| `address1`  | string    | not null                       |
+| `address2`  | string    | not null                       |
+| `city`      | string    | not null                       |
+| `state`     | string    | not null                       |
+| `zipcode`   | integer   | not null                       |
 | `longitude` | float     | not null, indexed              |
 | `latitude`  | float     | not null, indexed              |
 | `owner_id`  | bigint    | not null, indexed, foreign key |
@@ -65,6 +69,7 @@
 | `spot_id`      | bigint    | indexed, foreign_key           |
 | `author_id`    | bigint    | not null, indexed, foreign_key |
 | `recipient_id` | bigint    | not null, indexed, foreign_key |
+| `recommended`  | string    | not null                       |
 | `body`         | string    | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
