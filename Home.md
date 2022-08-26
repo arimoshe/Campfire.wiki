@@ -1,0 +1,13 @@
+Welcome to the Campfire wiki!
+
+# Campfire Design Documents
+
+[Campfire Live]()
+
++ [MVP list](mvp-list)
++ [Schema](schema)
++ [Sample State]()
++ [Frontend routes and components]()
++ [Backend routes]()
+
+
