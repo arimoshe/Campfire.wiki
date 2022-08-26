@@ -69,7 +69,7 @@
 | `spot_id`      | bigint    | indexed, foreign_key           |
 | `author_id`    | bigint    | not null, indexed, foreign_key |
 | `recipient_id` | bigint    | not null, indexed, foreign_key |
-| `recommended`  | string    | not null                       |
+| `recommended`  | boolean   | not null                       |
 | `body`         | string    | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
