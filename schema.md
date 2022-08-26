@@ -29,6 +29,7 @@
 | `longitude` | float     | not null, indexed              |
 | `latitude`  | float     | not null, indexed              |
 | `owner_id`  | bigint    | not null, indexed, foreign key |
+| `price`     | float     | not null                       |
 | `created_at`| datetime  | not null                       |
 | `updated_at`| datetime  | not null                       |
 
