@@ -6,7 +6,7 @@ Welcome to the Campfire wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Sample State]()
++ [Sample State](sample-state)
 + [Frontend routes and components]()
 + [Backend routes]()
 
