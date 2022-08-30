@@ -56,6 +56,27 @@
         recommendedAvg: 0.98298,
         numberReviews: 33
       },
+    }, 
+    bookings:{
+
+      1:{
+        id:1, 
+        customerId: 222,
+        ownerId: 98,
+        spot_id: 12,
+        start_date: 2022-11-19 10:00:00,
+        ene_date: 2022-11-23 10:00:00,
+        guests: 3
+      }
+    },
+    reviews: {
+      1:{
+        id:1,
+        spot_id: 19,
+        author_id: 218,
+        recommended: true,
+        body: "bla bla bla"
+      }
     }
   },
   filters: {
