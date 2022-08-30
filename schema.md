@@ -7,7 +7,7 @@
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `response_rate`   | float     |                           |
+| `response_rate`   | float     | not null                  |
 | `response_time`   | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -78,7 +78,6 @@
 | `id`           | bigint    | not null, primary key          |
 | `spot_id`      | bigint    | indexed, foreign_key           |
 | `author_id`    | bigint    | not null, indexed, foreign_key |
-| `recipient_id` | bigint    | not null, indexed, foreign_key |
 | `recommended`  | boolean   | not null                       |
 | `body`         | string    | not null                       |
 | `created_at`   | datetime  | not null                       |
