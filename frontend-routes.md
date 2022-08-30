@@ -1,0 +1,29 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `BookingIndex`
+    + `BookingIndexItem`
++ `/search`
+  + `SpotIndex`
+    + `SpotIndexItem`
+    + `SearchMapComponent`
+    + `FilterModal`
++ `/spot/:spotId`
+  + `SpotShow`
+  + `ReviewsShow`
++ `/trips`
+  + `BookingIndex`
+    + `BookingIndexItem`
++ `/about`?
+  + `AboutSplash`?
+Bonus: 
++ `/inbox`
+  + `ConversationItem`
++ `/inbox/:message_id`
+  + `MessageItem`
