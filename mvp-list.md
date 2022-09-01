@@ -12,7 +12,7 @@ Campfire, a HipCamp clone, is a travel site that allows users both offer for ren
 ### 3. Spots (09/07/2022, 2 days)
   + Home splash screen with spots to say at
   + Pages for each spot with images, description and location
-  + Activities, natural features and stats(size, accomodations)
+  + Activities, natural features and stats(size, accommodations)
 
 ### 4. Bookings (09/09/2022, 2 days)
   + Logged in users can book a stay
@@ -25,7 +25,7 @@ Campfire, a HipCamp clone, is a travel site that allows users both offer for ren
   + Add map to spots pages 
 
 ### 6. Reviews (09/14/2022, 1 day)
-  + Spots pages have prepopulated reviews
+  + Spots pages have pre-populated reviews
   + ability to leave a review if user has booked a stay at a Spot
 
 ### 7. Production README (09/15/2022, 0.5 days)
