@@ -14,8 +14,9 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many chirps`
-+ `has_many likes`
++ `has_many spots`
++ `has_many bookings`
++ `has_many reviews` 
   
 ## `spots`
 | column name   | data type | details                        |
@@ -43,11 +44,8 @@
 
 
 + `owner_id` references `users`
-+ `type_id` references `types`
 + index on `owner_id`
 + `belongs_to owner`
-+ index on `type_id`
-+ belongs_to `type`
   
 ## `bookings`
 | column name   | data type | details                        |
@@ -90,56 +88,30 @@
 + `belongs_to author`
 + `belongs_to spot`
 
-
-
-
-## `activities`
+## `tags`
 | column_name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
 | `name`       | string    | not null                       |
+| `type`       | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-## `spot_activities`
+## `spot_tags`
 
 | column_name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
-| `activity_id` | string    | not null, indexed, foreign_key |
+| `type_id`     | string    | not null, indexed, foreign_key |
 | `spot_id`     | bigint    | not null, indexed, foreign_key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-+ Join Table
-+ `activity_id` references `activities`
-+ `spot_id` references `spots`
-+ index on `activity_id`
-+ index on `spot_id`
-
-
-## `features`
-| column_name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | bigint    | not null, primary key          |
-| `name`       | string    | not null                       |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-## `spot_features`
-
-| column_name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | bigint    | not null, primary key          |
-| `feature_id`  | string    | not null, indexed, foreign_key |
-| `spot_id`     | bigint    | not null, indexed, foreign_key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
 
 + Join Table
-+ `feature_id` references `features`
++ `tag_id` references `tags`
 + `spot_id` references `spots`
-+ index on `feature_id`
++ index on `tag_id`
 + index on `spot_id`
 
 ## Bonus
@@ -152,44 +124,5 @@
 | `recipient_id` | bigint    | not null, indexed, foreign_key |
 | `booking_id`   | bigint    | indexed, foreign_key           |
 | `body`         | string    | not null                       |
-| `created_at`   | datetime  | not null                       |
-| `updated_at`   | datetime  | not null                       |
-
-
-## `amenities`
-| column_name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | bigint    | not null, primary key          |
-| `name`       | string    | not null                       |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-
-## `spot_amenities`
-
-| column_name    | data type | details                        |
-|----------------|-----------|--------------------------------|
-| `id`           | bigint    | not null, primary key          |
-| `amenity_id`   | string    | not null, indexed, foreign_key |
-| `spot_id`      | bigint    | not null, indexed, foreign_key |
-| `created_at`   | datetime  | not null                       |
-| `updated_at`   | datetime  | not null                       |
-
-## `terrains`
-| column_name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | bigint    | not null, primary key          |
-| `name`       | string    | not null                       |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-
-## `spot_terrains`
-
-| column_name    | data type | details                        |
-|----------------|-----------|--------------------------------|
-| `id`           | bigint    | not null, primary key          |
-| `terrain_id`   | string    | not null, indexed, foreign_key |
-| `spot_id`      | bigint    | not null, indexed, foreign_key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
