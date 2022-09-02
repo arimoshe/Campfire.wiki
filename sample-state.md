@@ -4,6 +4,16 @@
 ```js
 {
   entities: {
+    session: {
+      username: "test",
+      sessionToken:"34d8ch36sv3hd7ddfvfd3dsawv"
+    }
+    user: {
+      firstName: "John",
+      lastName: "Doe",
+      response_rate: .92
+      responseTime: "2 hours"
+    }
     spots: {
       1: {
         id: 1,
@@ -77,7 +87,34 @@
         recommended: true,
         body: "bla bla bla"
       }
+    },
+    actvities: {
+      1: {
+        id:1,
+        name: "Fishing"
+      }
     }
+    spot_activities: {
+      1: {
+        id: 1,
+        spot_id: 233,
+        activity_id: 2
+      }
+    }
+    features:{
+      1: {
+        id:1,
+        name: "Redwoods"
+      }
+    }
+    spot_features: {
+      1: {
+        id: 1,
+        spot_id: 123,
+        feature_id: 4
+      }
+    }
+
   },
   filters: {
     lodging: true,
