@@ -32,9 +32,5 @@
 + `PATCH /api/reviews` - ¿Updates a review?
 
 
-### `activites`
-+ `GET /api/spot/:spotId/activities` - returns all activities for spotId
-
-
-### `features`
-+ `GET /api/spot/:spotId/features` - returns all features for spotId
+### `tags`
++ `GET /api/spot/:spotId/tags` - returns all activities for spotId
