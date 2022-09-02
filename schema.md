@@ -37,9 +37,9 @@
 | `acres`       | integer   | not null                       |
 | `capacity`    | integer   | not null                       |
 | `about`       | string    | not null                       |
-| `lodging`     | boolean   | not null                       |
-| `RV`          | boolean   | not null                       |
-| `tents`       | boolean   | not null                       |
+| `lodgings`    | integer   | not null                       |
+| `RVs`          | integer   | not null                       |
+| `tents`       | integer   | not null                       |
 | `high_demand` | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
