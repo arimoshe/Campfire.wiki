@@ -59,6 +59,7 @@
 | `start_date`  | datetime  | not null                       |
 | `end_date`    | datetime  | not null                       |
 | `guests`      | integer   | not null                       |
+| `price`       | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
