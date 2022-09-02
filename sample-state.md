@@ -1,4 +1,4 @@
-### Sample State - Search Results Page
+### Sample State 
 
 
 ```js
