@@ -117,9 +117,9 @@
 
   },
   filters: {
-    lodging: true,
-    RV: true,
-    tents: true,
+    lodging: 0,
+    RV: 1,
+    tents: 3,
     priceMax: 100,
     mapLongituteMin: 100.23456,
     mapLongituteMax: 145.98765,
