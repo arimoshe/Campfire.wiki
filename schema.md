@@ -38,7 +38,7 @@
 | `capacity`    | integer   | not null                       |
 | `about`       | string    | not null                       |
 | `lodgings`    | integer   | not null                       |
-| `RVs`          | integer   | not null                       |
+| `RVs`         | integer   | not null                       |
 | `tents`       | integer   | not null                       |
 | `high_demand` | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
